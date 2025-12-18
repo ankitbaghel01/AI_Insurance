@@ -1,0 +1,87 @@
+# Docker ignore - excludes files from Docker build context
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv/
+
+# Claude Code
+.claude/
+.claude-code/
+claude/
+
+# Git
+.git/
+.gitignore
+.gitattributes
+
+# Documentation
+*.md
+docs/
+README.md
+LICENSE
+CHANGELOG.md
+PROJECT_DOCUMENTATION.md
+INTERVIEW_QUESTIONS.md
+PERFORMANCE_GUIDE.md
+OPTIMIZATION_SUMMARY.md
+IMPROVEMENTS.md
+QUICK_START.md
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Testing
+tests/
+test_*.py
+*_test.py
+.pytest_cache/
+.coverage
+htmlcov/
+
+# CI/CD
+.github/
+.gitlab-ci.yml
+.travis.yml
+azure-pipelines.yml
+
+# Docker files
+Dockerfile*
+docker-compose*.yml
+.dockerignore
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+tmp/
+temp/
+*.tmp
+
+# Database files (use volumes instead)
+*.db
+*.sqlite
+*.sqlite3
+
+# Cache
+__pycache__/
+*.pyc
+.cache/
+
+# Large files
+*.zip
+*.tar.gz
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
